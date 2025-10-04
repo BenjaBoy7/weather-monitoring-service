@@ -1,0 +1,26 @@
+{
+  "name": "weather-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "axios": "^1.4.0",
+    "socket.io-client": "^4.7.2",
+    "@reduxjs/toolkit": "^1.9.5",
+    "react-redux": "^8.1.2"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0",
+    "typescript": "^5.2.2",
+    "@types/react": "^18.2.23",
+    "@types/react-dom": "^18.2.8",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}

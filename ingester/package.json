@@ -1,0 +1,14 @@
+{
+  "name": "weather-ingester",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "dotenv": "^16.0.3",
+    "socket.io-client": "^4.7.2",
+    "mysql2": "^3.3.0"
+  }
+}
